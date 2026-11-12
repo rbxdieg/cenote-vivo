@@ -1,0 +1,4 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth} body{color:#e6f1f2;font-family:Inter,sans-serif}
+.glow{text-shadow:0 0 40px rgba(34,211,238,.45)}
+.cave{background:radial-gradient(ellipse at 50% -10%,rgba(34,211,238,.18),transparent 55%),radial-gradient(ellipse at 50% 120%,rgba(16,185,129,.12),transparent 60%),#07090c}
